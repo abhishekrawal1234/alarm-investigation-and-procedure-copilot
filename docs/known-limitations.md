@@ -9,4 +9,3 @@
 - **Generated answers:** Gemini responses can vary and may contain unsupported statements. Citations and source data should be checked.
 - **External services:** Document retrieval and answer generation depend on Pinecone and Gemini availability and credentials.
 - **Docker:** The Docker configuration has not been validated on the development machine.
-- **API coverage:** Not every endpoint in the supplied Postman collection has been individually verified in the documented test runs.
