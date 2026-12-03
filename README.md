@@ -61,6 +61,66 @@ flowchart TD
     Orchestration -->|Answer and trace| UI
 ```
 
+## Project Structure
+
+```text
+alarm-investigation-copilot/
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+├── apps/
+│   ├── backend/
+│   │   ├── routers/
+│   │   │   ├── alarms.py
+│   │   │   ├── analytics.py
+│   │   │   ├── assets.py
+│   │   │   ├── calculations.py
+│   │   │   └── recommendations.py
+│   │   ├── answer_generator.py
+│   │   ├── auth.py
+│   │   ├── data.py
+│   │   ├── investigation.py
+│   │   ├── main.py
+│   │   ├── planner.py
+│   │   └── pydantic_models.py
+│   └── frontend/
+│       └── app.py
+├── docs/
+│   ├── api-integration.md
+│   ├── architecture.md
+│   ├── design-decisions.md
+│   ├── known-limitations.md
+│   ├── mcp-tool-catalog.md
+│   └── rag-design.md
+├── mcp-servers/
+│   └── alarm-management/
+│       ├── server.py
+│       └── test_client.py
+├── rag/
+│   ├── documents/
+│   │   ├── compressor_troubleshooting.md
+│   │   └── pump_maintenance.md
+│   ├── ingestion/
+│   │   └── ingest.py
+│   ├── retrieval/
+│   │   └── search.py
+│   ├── tests/
+│   │   └── try_rag.py
+│   └── config.py
+├── tests/
+│   ├── e2e/
+│   │   └── test_investigation_e2e.py
+│   └── integration/
+│       └── test_simulator_core.py
+├── .env.example
+├── .gitignore
+├── Dockerfile
+├── docker-compose.yml
+├── Makefile
+├── README.md
+└── requirements.txt
+```
+
 ## MCP Tools
 
 The Alarm Management MCP server exposes the following tools:
